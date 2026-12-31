@@ -170,6 +170,107 @@ h2{font-size:clamp(2.1rem,4.5vw,3.35rem);line-height:1.06;letter-spacing:-.055em
 <div class="source-links" style="margin-top:18px"><a download="" href="sources/Mission_Audit_SENDIS_Questions.docx">Énoncé de la mission (.docx)</a></div>
 </div></div></div></article>
 
+<article class="project">
+  <div class="project-top">
+    <div class="label">Étude économétrique sur données simulées · Data Analytics · Prévision financière</div>
+    <h3>03 — Prévision économétrique du chiffre d'affaires</h3>
+    <p>SENEGAL DISTRIBUTION SA · Analyse de 72 observations mensuelles (2020–2025), modélisation économétrique et prévision du chiffre d'affaires à six mois.</p>
+  </div>
+
+  <div class="project-body">
+    <div class="metrics">
+      <div class="metric"><strong>72</strong><span>observations mensuelles</span></div>
+      <div class="metric"><strong>97,0 %</strong><span>R² du modèle OLS complet</span></div>
+      <div class="metric"><strong>3,24 %</strong><span>MAPE du modèle Holt-Winters</span></div>
+      <div class="metric"><strong>6 mois</strong><span>horizon de prévision</span></div>
+    </div>
+
+    <div class="project-cols">
+      <div>
+        <h4>Contexte et objectifs</h4>
+        <p>Étude économétrique appliquée à une entreprise fictive de distribution de produits de grande consommation. L'objectif est d'explorer les déterminants du chiffre d'affaires, d'évaluer les relations entre variables économiques et de construire un modèle de prévision à court terme.</p>
+
+        <h4>Données et variables étudiées</h4>
+        <ul>
+          <li>Chiffre d'affaires mensuel en FCFA.</li>
+          <li>Dépenses marketing.</li>
+          <li>Nombre de clients actifs.</li>
+          <li>Indice des prix.</li>
+          <li>Nombre de jours fériés.</li>
+        </ul>
+
+        <h4>Méthodologie économétrique</h4>
+        <ul>
+          <li>Exploration et statistiques descriptives des 72 observations.</li>
+          <li>Analyse des corrélations entre les variables.</li>
+          <li>Régression linéaire multiple par les moindres carrés ordinaires (OLS).</li>
+          <li>Diagnostic de multicolinéarité à l'aide du VIF.</li>
+          <li>Tests de diagnostic des résidus : Durbin-Watson, Jarque-Bera et Breusch-Pagan.</li>
+          <li>Comparaison du modèle saisonnier naïf et du modèle Holt-Winters.</li>
+        </ul>
+
+        <h4>Résultats de la prévision</h4>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Indicateur</th><th>Holt-Winters</th></tr></thead>
+            <tbody>
+              <tr><td>MAE</td><td>4 063 185 FCFA</td></tr>
+              <tr><td>RMSE</td><td>5 279 484 FCFA</td></tr>
+              <tr><td>MAPE</td><td>3,24 %</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h4>Visualisation des prévisions</h4>
+        <img class="workflow" src="PROJET_01_PREVISION_CA/visualisations/prevision_ca_2026.png" alt="Prévision du chiffre d'affaires sur six mois">
+        <div class="caption">Prévisions historiques calculées à partir des données disponibles jusqu'en décembre 2025.</div>
+
+        <h4>Prévisions mensuelles</h4>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Mois</th><th>CA prévisionnel</th></tr></thead>
+            <tbody>
+              <tr><td>Janvier 2026</td><td>128,61 M FCFA</td></tr>
+              <tr><td>Février 2026</td><td>124,14 M FCFA</td></tr>
+              <tr><td>Mars 2026</td><td>129,97 M FCFA</td></tr>
+              <tr><td>Avril 2026</td><td>129,75 M FCFA</td></tr>
+              <tr><td>Mai 2026</td><td>132,29 M FCFA</td></tr>
+              <tr><td>Juin 2026</td><td>132,48 M FCFA</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4>Interprétation et limites</h4>
+        <div class="callout warn">
+          <strong>Prudence méthodologique.</strong> Les données sont entièrement simulées. La forte corrélation entre le nombre de clients actifs et l'indice des prix entraîne une multicolinéarité. Les prévisions sont des résultats historiques de l'exercice, et non des prévisions actualisées. Une corrélation ne démontre pas une causalité.
+        </div>
+
+        <h4>Outils et compétences mobilisées</h4>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">Statsmodels</span>
+          <span class="tag">R</span>
+          <span class="tag">Économétrie</span>
+          <span class="tag">Holt-Winters</span>
+          <span class="tag">Prévision financière</span>
+        </div>
+
+        <div class="source-links" style="margin-top:18px">
+          <a download href="PROJET_01_PREVISION_CA/reports/RAPPORT_ANALYSE_ECONOMETRIQUE.pdf">Rapport économétrique (.pdf)</a>
+          <a href="PROJET_01_PREVISION_CA/notebooks/01_exploration_donnees.ipynb">Notebook exploration</a>
+          <a href="PROJET_01_PREVISION_CA/notebooks/02_analyse_econometrique.ipynb">Notebook économétrie</a>
+          <a href="PROJET_01_PREVISION_CA/notebooks/03_prevision_ca.ipynb">Notebook prévision</a>
+          <a href="PROJET_01_PREVISION_CA/R/analyse_econometrique.R">Script R</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+
 <div class="subsection" id="nouveaux-projets">
 <div class="section-head">
 <div><div class="kicker">Laboratoire d'analyse · feuille de route</div><h2>Économétrie &amp; modèles prédictifs</h2></div>
