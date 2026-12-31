@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = chiffre_affaires_fcfa ~ depenses_marketing_fcfa + 
+    clients_actifs + indice_prix + jours_feries, data = donnees)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-6314432 -2518584    -5423  1832876  9325458 
+
+Coefficients:
+                          Estimate Std. Error t value Pr(>|t|)    
+(Intercept)             -1.008e+08  1.862e+07  -5.413 9.01e-07 ***
+depenses_marketing_fcfa  3.038e+00  2.758e-01  11.015  < 2e-16 ***
+clients_actifs           4.354e+04  6.070e+03   7.174 7.39e-10 ***
+indice_prix              1.307e+06  2.374e+05   5.505 6.29e-07 ***
+jours_feries             6.661e+05  3.898e+05   1.709   0.0921 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 3436000 on 67 degrees of freedom
+Multiple R-squared:  0.9705,	Adjusted R-squared:  0.9687 
+F-statistic: 550.9 on 4 and 67 DF,  p-value: < 2.2e-16
+
